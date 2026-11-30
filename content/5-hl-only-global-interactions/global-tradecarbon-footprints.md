@@ -54,5 +54,7 @@ Use of agrochemicals (pesticides and fertilisers)
 Deforestation/land degradation
 Loss of biodiversity
 
+To record what you learn, make a copy of **[this note-taking template](https://docs.google.com/document/d/1LL-F_Ni5TsxmDy9IxNPSCUOXwnHIqHAG9oF8RVhask4/edit?usp=sharing)**. It is framed as a detailed plan for a long response (Paper 3 part a) style, with preloaded topic sentences to divide the response into sections/paragraphs to address the impact of agro-industrialisation on the atmosphere, water, and land at different scales. 
+
 **Plenary/a TOK moment:** 
 Should a place/society that consumes goods take responsibility for the carbon emissions or the place/society that produces them?
