@@ -4,6 +4,10 @@ parent: tourism-and-sport-at-the-local-and-national-scale
 order: 40
 source: https://geogjon.weebly.com/glastonbury.html
 ---
+![](assets/glastonbury-banner.png)
+
+**Temporary sites of leisure** are places that are returned to another use after the leisure activity has taken place. This could be a one-off leisure event like the Olympics, or an annual one - for music, religion, or sports. They can be small-scale, like a seasonal village fair, or large-scale, involving thousands of people. You will become an expert in one of the latter, Glastonbury Festival, one of the largest music festivals in the world. 
+
 **Tuning in**
 Start by reading **[this presentation](https://docs.google.com/presentation/d/1MAVUD16cXNKl_oRphnBDMh0SjE1duaLl-wgz4fuZO6Y/edit?usp=sharing),** which introduces the Glastonbury Festival and its location.
 Take some notes!
